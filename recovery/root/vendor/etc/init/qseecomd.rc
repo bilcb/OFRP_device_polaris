@@ -1,0 +1,6 @@
+service vendor.qseecomd /vendor/bin/qseecomd
+    socket notify-topology stream 660 system drmrpc
+    disabled
+    seclabel u:r:init:s0
+    user root
+    group root drmrpc
